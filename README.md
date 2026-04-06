@@ -140,7 +140,7 @@ Ingresar token (nuevo directivo)
 
 ## 🔗 Repositorio del Backend
 
-➡️ [nutriplan-backend](#) — Python + FastAPI + MySQL
+➡️ [https://github.com/pauloodd723/NutriPlan_Backend](#) — Python + FastAPI + MySQL
 
 ---
 
